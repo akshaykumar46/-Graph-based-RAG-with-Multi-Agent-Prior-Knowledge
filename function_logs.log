@@ -1,0 +1,3 @@
+2024-11-12 23:52:07,926 - DEBUG - This is a print statement inside the function.
+Logging this will go to the log file.
+

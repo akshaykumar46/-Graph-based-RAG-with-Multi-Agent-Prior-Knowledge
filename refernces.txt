@@ -1,0 +1,22 @@
+https://spoke.rbvi.ucsf.edu/docs/index.html
+
+1. Soman, K., Rose, P. W., Morris, J. H., Akbas, R. E., Smith, B., Peetoom, B., Villouta-Reyes, C., Cerono, G.,
+Shi, Y., Rizk-Jackson, A., Israni, S., Nelson, C. A., Huang, S., and Baranzini, S. E. (2024). Biomedical knowledge
+graph-optimized prompt generation for large language models. arXiv: 2311.17330.
+2. SPOKE Nodes and Edges (https://spoke.rbvi.ucsf.edu/docs/index.html).
+3. SERPER DEV TOOL used by LLM to search on the internet (https://serper.dev/).
+4. Crewai- an opensource framework to build multi agentic systems(https://www.crewai.com/)
+
+• Disease->contains->Disease
+• Disease->isa→Disease
+• Disease->localizes->Anatomy
+• Disease->presents->Symptom
+
+
+{
+  "Node Type": {
+     "Node value":{
+        "relationship": [{"Other Node Type" : Other Node Value}]
+        }
+     }
+}
